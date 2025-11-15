@@ -1,8 +1,3 @@
-<br>
-<br>
-
----
-
 ## 🎯 ¿En qué estoy trabajando ahora?
 
 **Próximo tema:** JOINs y relaciones entre tablas  
