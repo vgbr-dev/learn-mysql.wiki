@@ -34,19 +34,14 @@
 
 **Temas**:
 
-Sintaxis básica de SELECT
+1. Sintaxis básica de `SELECT`
+2. Alias con `AS`
+3. Filtrar datos con `WHERE`
+4. Operadores lógicos y de comparación (`=`, `<>`, `>`, `<`, `LIKE`, `BETWEEN`, `IN`)
+5. Ordenar resultados con `ORDER BY`
+6. Limitar resultados con `LIMIT`
 
-Alias con AS
-
-Filtrar datos con WHERE
-
-Operadores lógicos y de comparación (=, <>, >, <, LIKE, BETWEEN, IN)
-
-Ordenar resultados con ORDER BY
-
-Limitar resultados con LIMIT
-
-Ejercicio: Consultar una tabla de empleados y filtrar por salario o departamento.
+**Ejercicio**: Consultar una tabla de empleados y filtrar por salario o departamento.
 
 ## Módulo 3: Manipulación de datos
 
@@ -82,7 +77,7 @@ Modificar tablas (ALTER TABLE)
 
 Eliminar tablas (DROP TABLE)
 
-Ejercicio: Crear un modelo de base de datos para ventas con tablas de clientes, productos y pedidos.
+**Ejercicio**: Crear un modelo de base de datos para ventas con tablas de clientes, productos y pedidos.
 
 ## Módulo 5: Consultas intermedias y relaciones
 
@@ -106,7 +101,7 @@ Filtros sobre agregados con HAVING
 
 Funciones de agregación (COUNT, SUM, AVG, MIN, MAX)
 
-Ejercicio: Crear reportes de ventas por cliente y totales por mes.
+**Ejercicio**: Crear reportes de ventas por cliente y totales por mes.
 
 ## Módulo 6: Funciones y expresiones
 
@@ -124,7 +119,7 @@ Funciones condicionales (IF, CASE, IFNULL, COALESCE)
 
 Alias de columnas y cálculos personalizados
 
-Ejercicio: Crear una vista que muestre clientes con su edad y el número de días desde su última compra.
+**Ejercicio**: Crear una vista que muestre clientes con su edad y el número de días desde su última compra.
 
 ## Módulo 7: Vistas, índices y rendimiento
 
@@ -142,7 +137,7 @@ Análisis de rendimiento (EXPLAIN, ANALYZE)
 
 Introducción a la normalización y formas normales
 
-Ejercicio: Crear índices sobre campos consultados frecuentemente y medir mejoras.
+**Ejercicio**: Crear índices sobre campos consultados frecuentemente y medir mejoras.
 
 ## Módulo 8: Control, seguridad y transacciones
 
@@ -160,7 +155,7 @@ Aislamiento de transacciones (SET TRANSACTION ISOLATION LEVEL)
 
 Manejo de errores y bloqueos
 
-Ejercicio: Simular una transacción de compra con BEGIN, COMMIT y ROLLBACK.
+**Ejercicio**: Simular una transacción de compra con BEGIN, COMMIT y ROLLBACK.
 
 ## Módulo 9: SQL avanzado en MySQL
 
@@ -180,7 +175,7 @@ Triggers (CREATE TRIGGER para automatizar acciones)
 
 Eventos programados (CREATE EVENT, SCHEDULE)
 
-Ejercicio: Crear un procedimiento que actualice automáticamente el stock de productos y un trigger que registre los cambios.
+**Ejercicio**: Crear un procedimiento que actualice automáticamente el stock de productos y un trigger que registre los cambios.
 
 ## Módulo 10: Proyecto Final — Sistema de gestión de ventas
 
