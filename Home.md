@@ -68,7 +68,7 @@ Ejercicio: Insertar empleados nuevos, cambiar salarios y eliminar registros anti
 
 **Objetivo**: Comprender cómo se define y organiza la estructura de una base de datos.
 
-Temas:
+**Temas**:
 
 Tipos de datos en MySQL (INT, DECIMAL, VARCHAR, DATE, BOOLEAN, etc.)
 
@@ -87,7 +87,8 @@ Ejercicio: Crear un modelo de base de datos para ventas con tablas de clientes, 
 ## Módulo 5: Consultas intermedias y relaciones
 
 **Objetivo**: Aprender a combinar y resumir información de varias tablas.
-Temas:
+
+**Temas**:
 
 Tipos de JOIN en MySQL:
 
@@ -111,7 +112,7 @@ Ejercicio: Crear reportes de ventas por cliente y totales por mes.
 
 **Objetivo**: Aprender a procesar datos en las consultas.
 
-Temas:
+**Temas**:
 
 Funciones de texto (CONCAT, UPPER, LOWER, SUBSTRING, REPLACE)
 
@@ -129,7 +130,7 @@ Ejercicio: Crear una vista que muestre clientes con su edad y el número de día
 
 **Objetivo**: Mejorar la organización y velocidad de consultas.
 
-Temas:
+**Temas**:
 
 Qué son las vistas (CREATE VIEW, ALTER VIEW, DROP VIEW)
 
@@ -147,7 +148,7 @@ Ejercicio: Crear índices sobre campos consultados frecuentemente y medir mejora
 
 **Objetivo**: Aprender a manejar usuarios, permisos y consistencia de datos.
 
-Temas:
+**Temas**:
 
 Creación y gestión de usuarios (CREATE USER, DROP USER)
 
@@ -165,7 +166,7 @@ Ejercicio: Simular una transacción de compra con BEGIN, COMMIT y ROLLBACK.
 
 **Objetivo**: Dominar funciones y estructuras complejas.
 
-Temas:
+**Temas**:
 
 CTE (WITH — Common Table Expressions)
 
